@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DCN Cyber Café</title>
+
+<style>
+/* ===== GLOBAL THEME ===== */
+body{
+    margin:0;
+    font-family:'Segoe UI', Tahoma, sans-serif;
+    background:radial-gradient(circle at top,#2a0f3c,#0b0012);
+    color:#ffb6e9;
+}
+
+/* ===== HEADER ===== */
+header{
+    text-align:center;
+    padding:40px;
+    background:linear-gradient(90deg,#ff5fd2,#b16cff,#4facfe);
+    box-shadow:0 0 25px #ffb6e9;
+}
+header h1{
+    font-size:3em;
+    letter-spacing:2px;
+    text-shadow:0 0 20px #ffd6f5;
+}
+
+/* ===== SECTION ===== */
+section{
+    background:rgba(20,0,30,0.85);
+    margin:30px auto;
+    padding:30px;
+    max-width:1000px;
+    border-radius:16px;
+    box-shadow:0 0 20px #ffb6e9;
+}
+h2{
+    border-bottom:2px solid #ffb6e9;
+    padding-bottom:10px;
+    text-shadow:0 0 12px #ffd6f5;
+}
+
+/* ===== MODE CARDS ===== */
+.modes{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.mode-card{
+    border:2px solid #ffb6e9;
+    padding:22px;
+    border-radius:16px;
+    cursor:pointer;
+    transition:0.35s;
+    background:linear-gradient(135deg,#1a001f,#2d0036);
+}
+.mode-card:hover{
+    background:linear-gradient(135deg,#ff8bd8,#c77dff);
+    color:#1a001f;
+    box-shadow:0 0 30px #ffd6f5;
+}
+
+/* ===== LAYOUT ===== */
+.layout{
+    display:grid;
+    grid-template-columns:3fr 1fr;
+    gap:20px;
+}
+.zone{
+    border:2px dashed #ffb6e9;
+    padding:20px;
+    border-radius:16px;
+}
+.zone h3{
+    text-align:center;
+    text-shadow:0 0 10px #ffd6f5;
+}
+
+/* ===== PC GRID ===== */
+.pc-grid{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:12px;
+}
+.pc-grid button{
+    padding:12px;
+    background:linear-gradient(135deg,#24002a,#3b0044);
+    border:1px solid #ffb6e9;
+    color:#ffb6e9;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+.pc-grid button:hover{
+    background:linear-gradient(135deg,#ff8bd8,#c77dff);
+    color:#1a001f;
+    box-shadow:0 0 15px #ffd6f5;
+}
+
+/* ===== SUMMARY ===== */
+.summary{
+    margin-top:25px;
+    padding:25px;
+    border:1px solid #ffb6e9;
+    border-radius:18px;
+    text-align:center;
+    background:linear-gradient(135deg,#1a001f,#2d0036);
+    box-shadow:0 0 25px #ffb6e9;
+}
+
+/* ===== CONTACT ===== */
+#contact{
+    background:linear-gradient(135deg,#ff8bd8,#c77dff,#4facfe);
+    box-shadow:0 0 30px #ffd6f5;
+    border-radius:20px;
+    text-align:center;
+    color:#1a001f;
+}
+#contact h2{
+    text-shadow:0 0 15px #ffffff;
+    border:none;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#0b0012;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 -5px 25px #ffb6e9;
+}
+footer p{
+    color:#ffd6f5;
+    letter-spacing:2px;
+    font-size:0.9em;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>FASTNET CYBER CAFÉ</h1>
+    <p>Study • Gaming • High Speed Internet</p>
+</header>
+
+<section>
+    <h2>1️⃣ Choose Your Mode</h2>
+
+    <div class="modes">
+        <div class="mode-card"
+        onclick="setMode('☕ Chill Grind',
+        'Assignments, browsing & office work',
+        'RM 5.00 / hour')">
+            ☕ <b>Chill Grind</b>
+            <p>Soft life, still productive</p>
+        </div>
+
+        <div class="mode-card"
+        onclick="setMode('🌙 No-Sleep Gang',
+        '12AM – 6AM unlimited internet',
+        'RM 15.00 (Night Deal)')">
+            🌙 <b>No-Sleep Gang</b>
+            <p>Late night but still cute</p>
+        </div>
+
+        <div class="mode-card"
+        onclick="setMode('🔥 Beast Mode',
+        'High-end gaming PC & low latency',
+        'RM 10.00 / hour')">
+            🔥 <b>Beast Mode</b>
+            <p>Cute but deadly</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>2️⃣ Cyber Café Layout</h2>
+
+    <div class="layout">
+
+        <div class="zone">
+            <h3>🧑‍💻 Customer PCs</h3>
+            <div class="pc-grid">
+                <button onclick="selectPC(1)">PC 1</button>
+                <button onclick="selectPC(2)">PC 2</button>
+                <button onclick="selectPC(3)">PC 3</button>
+                <button onclick="selectPC(4)">PC 4</button>
+                <button onclick="selectPC(5)">PC 5</button>
+                <button onclick="selectPC(6)">PC 6</button>
+                <button onclick="selectPC(7)">PC 7</button>
+                <button onclick="selectPC(8)">PC 8</button>
+                <button onclick="selectPC(9)">PC 9</button>
+                <button onclick="selectPC(10)">PC 10</button>
+            </div>
+        </div>
+
+        <div class="zone" style="text-align:center;">
+            <h3>👩‍💼 Staff Counter</h3>
+            <p>🖥 Admin PC</p>
+            <p>🗄 Server</p>
+            <p>🖨 Printer</p>
+            <small>(Staff only)</small>
+        </div>
+
+    </div>
+
+    <div class="summary">
+        <h3 id="mode">Mode: Not selected</h3>
+        <p id="desc">Please choose a mode</p>
+        <p id="pc">PC: Not selected</p>
+        <h2 id="price"></h2>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>💖 Get Connected</h2>
+    <p>📍 Cyber Street, Melaka</p>
+    <p>📞 012-3456789</p>
+    <p>📧 FastNetcybercafe@email.com</p>
+    <p style="margin-top:20px;letter-spacing:2px;">
+        Pretty • Powerful • Always Online
+    </p>
+</section>
+
+<footer>
+    <p>&copy; 2026 DCN Cyber Café | ISLAND 4</p>
+</footer>
+
+<script>
+function setMode(name,desc,price){
+    document.getElementById("mode").innerText = "Mode: " + name;
+    document.getElementById("desc").innerText = desc;
+    document.getElementById("price").innerText = price;
+}
+function selectPC(pc){
+    document.getElementById("pc").innerText = "PC Selected: PC " + pc;
+}
+</script>
+
+</body>
+</html>
